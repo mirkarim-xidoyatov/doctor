@@ -1,0 +1,266 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f5f5f5;
+}
+
+img {
+  display: block;
+}
+
+.container {
+  width: 1246px;
+  margin-inline: auto;
+  padding-inline: 20px;
+}
+
+.site-header {
+  padding-block: 56px 80px;
+}
+
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-list {
+  display: flex;
+  column-gap: 40px;
+  margin-block: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.navbar-link {
+  color: #1f153480;
+  text-decoration-line: none;
+}
+
+.service-line {
+  display: inline-block;
+  margin-inline: auto;
+  width: 56px;
+  height: 2px;
+  background-color: #000;
+}
+
+.hero {
+  padding-block: 106px 190px;
+  background-image: url("./illustration.png");
+  background-repeat: no-repeat;
+  background-position: calc(50% + 230px);
+  background-size: 500px 100%;
+}
+
+.hero-wrapper {
+  width: 270px;
+}
+
+.apps-inner-box {
+  width: 400px;
+}
+
+.service {
+  padding-block: 100px;
+}
+
+.service-wrapper {
+  width: 952px;
+  margin-inline: auto;
+  margin-bottom: 80px;
+  text-align: center;
+}
+
+.hero-desc {
+  color: #7d7987;
+}
+
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 37px;
+  list-style-type: none;
+  margin-block: 0 68px;
+  padding-left: 0;
+}
+
+.service-item {
+  width: 350px;
+  padding-block: 54px 47px;
+  padding-inline: 39px 45px;
+  background-color: #fff;
+  border-radius: 20px;
+}
+
+.service-link {
+  display: block;
+  margin: auto;
+  width: 200px;
+  padding-block: 10px;
+  color: #458ff6;
+  border: 1px solid #458ff6;
+  border-radius: 55px;
+  text-align: center;
+  text-decoration-line: none;
+}
+
+.hero-link {
+  display: inline-block;
+  padding: 8px 25px;
+  color: #fff;
+  background-color: #458ff6;
+  border-radius: 55px;
+  text-align: center;
+  text-decoration-line: none;
+}
+
+.apple-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.doctor-item {
+  display: block;
+  width: 200px;
+  padding: 10px 20px;
+  color: #458ff6;
+  border: 1px solid #458ff6;
+  border-radius: 55px;
+  text-align: center;
+  text-decoration-line: none;
+}
+
+.form {
+  display: flex;
+  justify-content: left;
+  color: #ffffff; 
+}
+.customer {
+  padding-block: 100px;
+}
+
+.customer-wrapper {
+  padding-block: 64px 89px;
+  background-image: linear-gradient(#67C3F3, #5A98F2);
+  border-radius: 24px;
+}
+
+.customer-title {
+  margin-block: 0 25px;
+  font-size: 36px;
+  color: #fff;
+  text-align: center;
+  line-height: 48px;
+}
+
+.customer-line {
+  display: block;
+  width: 56px;
+  height: 2px;
+  margin-inline: auto;
+  margin-bottom: 66px;
+  background-color: #fff;
+}
+
+.customer-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 110px;
+}
+
+.customer-text-box {
+  display: flex;
+  align-items: center;
+  column-gap: 29px;
+  width: 330px;
+  color: #fff;
+}
+
+.customer-feedback {
+  width: 420px;
+  margin: 0;
+  font-size: 19px;
+  color: #fff;
+  line-height: 30px;
+}
+
+.check {
+  display: flex;
+  justify-content: center;
+}
+
+.span-title {
+  display: inline-block;
+  margin-top: auto;
+  width: 56px;
+  height: 2px;
+  background-color: #000000;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  row-gap: 40px;
+  margin-block: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.item {
+  width: 340px;
+  padding: 20px 30px;
+}   
+
+.item-pic {
+  width: 393px;
+  height: 230px;
+  border-radius: 20px;
+}
+
+.item-desc {
+  font-size: 15px;
+  color: #7d7d7d;
+}
+
+.site-footer {
+  padding-block: 118px 113px;
+  background-image: linear-gradient(#67c3f3, #5a98f2);
+}
+
+.footer-wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.footer-box {
+  width: 391px;
+}
+
+.footer-text {
+  display: inline-block;
+  font-size: 20px;
+  color: #fff;
+  line-height: 60px;
+}
+
+.footer-list {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  margin-block: 0;
+  padding-left: 0;
+  list-style-type: none;
+}
+
+.footer-link {
+  color: #fff;
+  text-decoration-line: none;
+}
